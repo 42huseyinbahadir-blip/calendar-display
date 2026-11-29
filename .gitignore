@@ -1,0 +1,8 @@
+# Secrets
+include/secrets.h
+.env
+# Build output
+.pio/
+.vscode/
+test_host/test_parser
+.DS_Store
